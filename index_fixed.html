@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>กองลูกเสือพิเศษโรงเรียนสิริรัตนาธร</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* เปลี่ยนเป็น DB Heavent ได้หากมีฟอนต์ */
+body{
+font-family:"Prompt",sans-serif;
+background:#f5f5f5;
+color:#222;
+}
+
+header{
+
+background:#5B2C83;
+height:75px;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:0 50px;
+
+color:white;
+
+position:sticky;
+top:0;
+
+z-index:1000;
+
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+}
+.logo img{
+width:55px;
+height:55px;
+object-fit:contain;
+}
+.logo-text h2{
+font-size:20px;
+color:white;
+margin:0;
+line-height:1.2;
+}
+.logo-text p{
+font-size:12px;
+color:#FFD54F;
+margin-top:2px;
+}
+
+nav a{
+
+text-decoration:none;
+color:white;
+
+margin-left:30px;
+
+font-size:22px;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#FFD54F;
+
+}
+
+.hero{
+
+height:550px;
+
+background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.55)),
+url("https://scontent.fbkk12-3.fna.fbcdn.net/v/t39.30808-6/716451130_882272758227549_4368457500804093135_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s2048x1365&_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mkDgU6CM1A0Q7kNvwHCWTxT&_nc_oc=AdrVzFmBvsxssbOCTBuY5hvnIpVTbBO4v8o0NGo8CqMcocWEvCTIxozTq4Wf6ABibm4X2fDRjV7mHAs7SewkSRlW&_nc_zt=23&_nc_ht=scontent.fbkk12-3.fna&_nc_gid=iwIKvIEzGead5JhWzTjEkg&_nc_ss=7b2a8&oh=00_AQD5U2YJ_TOuFmDjld8QA_7Oj3rKaThAThci5lXSo2VTKQ&oe=6A4EFD7B");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+
+padding-left:80px;
+
+color:white;
+
+}
+
+.hero-text{
+
+max-width:700px;
+
+}
+
+.hero-text h1{
+
+font-size:72px;
+line-height:1.1;
+
+margin-bottom:20px;
+
+}
+
+.hero-text p{
+
+font-size:28px;
+
+margin-bottom:35px;
+
+}
+
+button{
+
+background:#FFD54F;
+
+border:none;
+
+padding:15px 45px;
+
+font-size:24px;
+
+border-radius:40px;
+
+cursor:pointer;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+background:white;
+
+}
+
+.container{
+
+width:90%;
+
+margin:auto;
+
+margin-top:40px;
+
+display:grid;
+
+grid-template-columns:2fr 1fr;
+
+gap:30px;
+
+}
+
+.main-news{
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.main-image{
+
+height:430px;
+
+background:#d9d9d9;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-size:40px;
+
+color:#777;
+
+}
+
+.main-content{
+
+padding:30px;
+
+}
+
+.main-content h2{
+
+font-size:42px;
+
+color:#5B2C83;
+
+margin-bottom:15px;
+
+}
+
+.main-content p{
+
+font-size:24px;
+
+line-height:1.7;
+
+}
+
+.sidebar{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.side-card{
+
+background:white;
+
+display:flex;
+
+padding:15px;
+
+border-radius:18px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+
+gap:15px;
+
+transition:.3s;
+
+}
+
+.side-card:hover{
+
+transform:translateY(-5px);
+
+}
+
+.thumb{
+
+width:120px;
+
+height:90px;
+
+background:#ddd;
+
+border-radius:12px;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.side-text h3{
+
+font-size:24px;
+
+color:#5B2C83;
+
+margin-bottom:8px;
+
+}
+
+.side-text p{
+
+font-size:18px;
+
+}
+
+.section{
+
+width:90%;
+
+margin:60px auto;
+
+}
+
+.section-title{
+
+font-size:44px;
+
+color:#5B2C83;
+
+margin-bottom:25px;
+
+border-left:8px solid #FFD54F;
+
+padding-left:15px;
+
+}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:25px;
+
+}
+
+.card{
+
+background:white;
+
+border-radius:18px;
+
+overflow:hidden;
+
+box-shadow:0 8px 18px rgba(0,0,0,.1);
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.card-image{
+
+height:220px;
+
+background:#ddd;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-size:30px;
+
+color:#777;
+
+}
+
+.card-body{
+
+padding:20px;
+
+}
+
+.card-body h3{
+
+font-size:30px;
+
+color:#5B2C83;
+
+margin-bottom:10px;
+
+}
+
+.card-body p{
+
+font-size:20px;
+
+line-height:1.6;
+
+}
+
+footer{
+
+margin-top:60px;
+
+background:#5B2C83;
+
+padding:50px;
+
+text-align:center;
+
+color:white;
+
+font-size:22px;
+
+}
+
+@media(max-width:1000px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+.hero-text h1{
+
+font-size:48px;
+
+}
+
+.hero-text p{
+
+font-size:22px;
+
+}
+
+}
+
+@media screen and (max-width:768px){
+
+header{
+    padding:12px 20px;
+    flex-direction:column;
+}
+
+.logo{
+    gap:10px;
+}
+
+.logo img{
+    width:42px;
+    height:42px;
+}
+
+.logo-text h2{
+    font-size:18px;
+}
+
+.logo-text p{
+    display:none;
+}
+
+nav{
+    margin-top:10px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+nav a{
+    font-size:15px;
+}
+
+.hero{
+    height:90vh;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero h2{
+    font-size:24px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.hero-btn{
+    font-size:16px;
+    padding:12px 28px;
+}
+
+.grid{
+    grid-template-columns:1fr;
+}
+
+.activity{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="logo.png" alt="Logo">
+<div class="logo-text">
+<h2>กองลูกเสือพิเศษโรงเรียนสิริรัตนาธร</h2>
+<p>Scout Special Troop</p>
+</div>
+</div>
+
+<nav>
+
+<a href="#">หน้าหลัก</a>
+
+<a href="#">ข่าวสาร</a>
+
+<a href="#">กิจกรรม</a>
+
+<a href="#">ประชาสัมพันธ์</a>
+
+<a href="#">ติดต่อ</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>SCOUT SPECIAL TROOP</h1>
+
+<p>
+
+</p>
+
+<button>ข่าวประชาสัมพันธ์</button>
+
+</div>
+
+</section>
+
+<div class="container">
+
+<div class="main-news">
+
+<div class="main-image">
+
+พื้นที่รูปข่าว
+
+</div>
+
+<div class="main-content">
+
+<h2>Thailand Contingent เตรียมความพร้อมสู่ MYJAM 15</h2>
+
+<p>
+
+กองลูกเสือพิเศษโรงเรียนสิริรัตนาธร
+จัดกิจกรรมเตรียมความพร้อมให้กับผู้แทนประเทศไทย
+เพื่อเข้าร่วมงาน Malaysian Jamboree ครั้งที่ 15
+
+</p>
+
+</div>
+
+</div>
+
+<div class="sidebar">
+
+<div class="side-card">
+
+<div class="thumb">รูป</div>
+
+<div class="side-text">
+
+<h3>Road to The Champions</h3>
+
+<p>กิจกรรมสร้างแรงบันดาลใจ</p>
+
+</div>
+
+</div>
+
+<div class="side-card">
+
+<div class="thumb">รูป</div>
+
+<div class="side-text">
+
+<h3>Pre Camp ครั้งที่ 2</h3>
+
+<p>ฝึกการอยู่ค่ายและการดำรงชีวิต</p>
+
+</div>
+
+</div>
+
+<div class="side-card">
+
+<div class="thumb">รูป</div>
+
+<div class="side-text">
+
+<h3>พิธีทบทวนคำปฏิญาณ</h3>
+
+<p>สวนสนามประจำปี</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<section class="section">
+
+<h2 class="section-title">
+
+ข่าวประชาสัมพันธ์
+
+</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="card-image">ภาพข่าว</div>
+
+<div class="card-body">
+
+<h3>MYJAM 15</h3>
+
+<p>เตรียมเดินทางสู่ประเทศมาเลเซีย</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-image">ภาพข่าว</div>
+
+<div class="card-body">
+
+<h3>บริการชุมชน</h3>
+
+<p>ลูกเสือจิตอาสาพัฒนาสังคม</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-image">ภาพข่าว</div>
+
+<div class="card-body">
+
+<h3>Scout Camp</h3>
+
+<p>กิจกรรมเดินทางไกลและพักแรม</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 กองลูกเสือพิเศษโรงเรียนสิริรัตนาธร
+
+</footer>
+
+</body>
+</html>
