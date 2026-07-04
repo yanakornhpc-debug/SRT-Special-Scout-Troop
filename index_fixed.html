@@ -1,495 +1,381 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>กองลูกเสือพิเศษโรงเรียนสิริรัตนาธร</title>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-/* เปลี่ยนเป็น DB Heavent ได้หากมีฟอนต์ */
 body{
-font-family:"Prompt",sans-serif;
-background:#f5f5f5;
-color:#222;
+
+    font-family:'Anuphan',sans-serif;
+
+    background:#F4F4F8;
+
+    color:#222;
+
 }
+
+img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+/* ==========================
+HEADER
+========================== */
 
 header{
 
-background:#5B2C83;
-height:75px;
+    position:fixed;
 
-display:flex;
-align-items:center;
-justify-content:space-between;
+    top:0;
 
-padding:0 50px;
+    left:0;
 
-color:white;
+    width:100%;
 
-position:sticky;
-top:0;
+    height:72px;
 
-z-index:1000;
+    background:#5B2C83;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 18px;
+
+    z-index:999;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
 
 }
 
 .logo{
-display:flex;
-align-items:center;
-gap:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
 }
+
+/* ==========================
+ใส่ลิงก์โลโก้ตรงนี้
+========================== */
+
 .logo img{
-width:55px;
-height:55px;
-object-fit:contain;
-}
-.logo-text h2{
-font-size:20px;
-color:white;
-margin:0;
-line-height:1.2;
-}
-.logo-text p{
-font-size:12px;
-color:#FFD54F;
-margin-top:2px;
-}
 
-nav a{
+    width:46px;
 
-text-decoration:none;
-color:white;
+    height:46px;
 
-margin-left:30px;
-
-font-size:22px;
-
-transition:.3s;
+    object-fit:contain;
 
 }
 
-nav a:hover{
+.logo h2{
 
-color:#FFD54F;
+    color:white;
+
+    font-size:15px;
+
+    line-height:1.2;
 
 }
+
+.menu{
+
+    color:white;
+
+    font-size:28px;
+
+}
+
+/* ==========================
+HERO
+========================== */
 
 .hero{
 
-height:550px;
+    margin-top:72px;
 
-background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.55)),
-url("https://scontent.fbkk12-3.fna.fbcdn.net/v/t39.30808-6/716451130_882272758227549_4368457500804093135_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s2048x1365&_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mkDgU6CM1A0Q7kNvwHCWTxT&_nc_oc=AdrVzFmBvsxssbOCTBuY5hvnIpVTbBO4v8o0NGo8CqMcocWEvCTIxozTq4Wf6ABibm4X2fDRjV7mHAs7SewkSRlW&_nc_zt=23&_nc_ht=scontent.fbkk12-3.fna&_nc_gid=iwIKvIEzGead5JhWzTjEkg&_nc_ss=7b2a8&oh=00_AQD5U2YJ_TOuFmDjld8QA_7Oj3rKaThAThci5lXSo2VTKQ&oe=6A4EFD7B");
+    height:88vh;
 
-background-size:cover;
-background-position:center;
+    display:flex;
 
-display:flex;
-align-items:center;
+    justify-content:center;
 
-padding-left:80px;
+    align-items:center;
 
-color:white;
+    text-align:center;
 
-}
+    padding:25px;
 
-.hero-text{
+    background:
 
-max-width:700px;
+    linear-gradient(
 
-}
+    rgba(70,20,110,.70),
 
-.hero-text h1{
+    rgba(70,20,110,.70)
 
-font-size:72px;
-line-height:1.1;
+    ),
 
-margin-bottom:20px;
+    url("https://scontent.fbkk13-2.fna.fbcdn.net/v/t39.30808-6/737577596_903859956068829_1305542071601986244_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1366&ctp=s2048x1366&_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_ohc=cI1kARjOBAkQ7kNvwFTAVAM&_nc_oc=AdrRBvZanhs1SoINnU32KfHctbCGTR5gfGwLoPoAxoStSOZciBDfTGf8iglAxgEg85br8ws6K8SMUav5l3NJI_FM&_nc_zt=23&_nc_ht=scontent.fbkk13-2.fna&_nc_gid=roM4ZYF0I3iapU0TRISqYA&_nc_ss=7b2a8&oh=00_AQDxx7uRzXLOtRhMs73RPOTWnwS3R7aYxMm_ayDJqG3Now&oe=6A4F0D3F");
 
-}
+    background-size:cover;
 
-.hero-text p{
-
-font-size:28px;
-
-margin-bottom:35px;
+    background-position:center;
 
 }
 
-button{
+.hero h1{
 
-background:#FFD54F;
+    color:white;
 
-border:none;
+    font-size:44px;
 
-padding:15px 45px;
+    line-height:1;
 
-font-size:24px;
-
-border-radius:40px;
-
-cursor:pointer;
-
-font-weight:bold;
-
-transition:.3s;
+    margin-bottom:15px;
 
 }
 
-button:hover{
+.hero h3{
 
-background:white;
+    color:#FFD54F;
 
-}
-
-.container{
-
-width:90%;
-
-margin:auto;
-
-margin-top:40px;
-
-display:grid;
-
-grid-template-columns:2fr 1fr;
-
-gap:30px;
+    margin-bottom:20px;
 
 }
 
-.main-news{
+.hero p{
 
-background:white;
+    color:white;
 
-border-radius:20px;
+    font-size:16px;
 
-overflow:hidden;
+    line-height:1.8;
 
-box-shadow:0 10px 25px rgba(0,0,0,.12);
-
-}
-
-.main-image{
-
-height:430px;
-
-background:#d9d9d9;
-
-display:flex;
-justify-content:center;
-align-items:center;
-
-font-size:40px;
-
-color:#777;
+    margin-bottom:35px;
 
 }
 
-.main-content{
+.hero a{
 
-padding:30px;
+    display:inline-block;
 
-}
+    background:#FFD54F;
 
-.main-content h2{
+    color:#5B2C83;
 
-font-size:42px;
+    padding:14px 28px;
 
-color:#5B2C83;
+    border-radius:40px;
 
-margin-bottom:15px;
-
-}
-
-.main-content p{
-
-font-size:24px;
-
-line-height:1.7;
+    font-weight:bold;
 
 }
 
-.sidebar{
+/* ==========================
+SECTION
+========================== */
 
-display:flex;
+section{
 
-flex-direction:column;
-
-gap:20px;
-
-}
-
-.side-card{
-
-background:white;
-
-display:flex;
-
-padding:15px;
-
-border-radius:18px;
-
-box-shadow:0 8px 20px rgba(0,0,0,.1);
-
-gap:15px;
-
-transition:.3s;
+    padding:40px 18px;
 
 }
 
-.side-card:hover{
+.title{
 
-transform:translateY(-5px);
+    font-size:26px;
 
-}
+    color:#5B2C83;
 
-.thumb{
+    font-weight:700;
 
-width:120px;
+    margin-bottom:20px;
 
-height:90px;
-
-background:#ddd;
-
-border-radius:12px;
-
-display:flex;
-justify-content:center;
-align-items:center;
+    position:relative;
 
 }
 
-.side-text h3{
+.title::after{
 
-font-size:24px;
+    content:"";
 
-color:#5B2C83;
+    width:60px;
 
-margin-bottom:8px;
+    height:4px;
 
-}
+    background:#FFD54F;
 
-.side-text p{
+    position:absolute;
 
-font-size:18px;
+    left:0;
 
-}
+    bottom:-8px;
 
-.section{
-
-width:90%;
-
-margin:60px auto;
+    border-radius:20px;
 
 }
 
-.section-title{
-
-font-size:44px;
-
-color:#5B2C83;
-
-margin-bottom:25px;
-
-border-left:8px solid #FFD54F;
-
-padding-left:15px;
-
-}
-
-.grid{
-
-display:grid;
-
-grid-template-columns:repeat(3,1fr);
-
-gap:25px;
-
-}
+/* ==========================
+CARD
+========================== */
 
 .card{
 
-background:white;
+    background:white;
 
-border-radius:18px;
+    border-radius:20px;
 
-overflow:hidden;
+    overflow:hidden;
 
-box-shadow:0 8px 18px rgba(0,0,0,.1);
+    margin-bottom:20px;
 
-transition:.3s;
-
-}
-
-.card:hover{
-
-transform:translateY(-8px);
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
 
 }
 
-.card-image{
+/* ==========================
+ใส่ลิงก์รูปข่าวตรงนี้
+========================== */
 
-height:220px;
+.card img{
 
-background:#ddd;
+    height:180px;
 
-display:flex;
-justify-content:center;
-align-items:center;
-
-font-size:30px;
-
-color:#777;
+    object-fit:cover;
 
 }
 
 .card-body{
 
-padding:20px;
+    padding:18px;
 
 }
 
 .card-body h3{
 
-font-size:30px;
+    color:#5B2C83;
 
-color:#5B2C83;
+    margin-bottom:10px;
 
-margin-bottom:10px;
+    font-size:20px;
 
 }
 
 .card-body p{
 
-font-size:20px;
+    color:#666;
 
-line-height:1.6;
+    line-height:1.7;
+
+    margin-bottom:18px;
 
 }
 
-footer{
+.btn{
 
-margin-top:60px;
+    display:inline-block;
 
-background:#5B2C83;
+    background:#FFD54F;
 
-padding:50px;
+    color:#5B2C83;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+}
+
+</style>
+/* ==========================
+QUICK MENU
+========================== */
+
+.quick-grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:16px;
+
+}
+
+.quick-grid a{
+
+background:white;
+
+border-radius:18px;
+
+padding:20px;
 
 text-align:center;
 
-color:white;
+box-shadow:0 8px 18px rgba(0,0,0,.08);
 
-font-size:22px;
+color:#5B2C83;
 
-}
+font-weight:700;
 
-@media(max-width:1000px){
-
-.container{
-
-grid-template-columns:1fr;
+transition:.3s;
 
 }
 
-.grid{
+.quick-grid a:hover{
 
-grid-template-columns:1fr;
-
-}
-
-.hero-text h1{
-
-font-size:48px;
+background:#FFD54F;
 
 }
 
-.hero-text p{
+.quick-grid a{
 
-font-size:22px;
-
-}
+font-size:34px;
 
 }
 
-@media screen and (max-width:768px){
+.quick-grid span{
 
-header{
-    padding:12px 20px;
-    flex-direction:column;
-}
+display:block;
 
-.logo{
-    gap:10px;
-}
+margin-top:10px;
 
-.logo img{
-    width:42px;
-    height:42px;
-}
-
-.logo-text h2{
-    font-size:18px;
-}
-
-.logo-text p{
-    display:none;
-}
-
-nav{
-    margin-top:10px;
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-    gap:15px;
-}
-
-nav a{
-    font-size:15px;
-}
-
-.hero{
-    height:90vh;
-    padding:20px;
-}
-
-.hero h1{
-    font-size:48px;
-}
-
-.hero h2{
-    font-size:24px;
-}
-
-.hero p{
-    font-size:16px;
-}
-
-.hero-btn{
-    font-size:16px;
-    padding:12px 28px;
-}
-
-.grid{
-    grid-template-columns:1fr;
-}
-
-.activity{
-    grid-template-columns:repeat(2,1fr);
-}
+font-size:15px;
 
 }
-
-
-</style>
 </head>
 
 <body>
@@ -497,180 +383,219 @@ nav a{
 <header>
 
 <div class="logo">
-<img src="file:///D:/%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%20%E0%B9%80%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B5/%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%93%E0%B9%8C/%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%AD%E0%B8%87.png" alt="Logo">
-<div class="logo-text">
-<h2>กองลูกเสือพิเศษโรงเรียนสิริรัตนาธร</h2>
-<p>Scout Special Troop</p>
+
+<!-- ใส่ลิงก์โลโก้ตรง src -->
+
+<img src="file:///D:/%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%20%E0%B9%80%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B5/%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%93%E0%B9%8C/%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%AD%E0%B8%87.png">
+
+<h2>
+
+กองลูกเสือพิเศษ
+
+<br>
+
+โรงเรียนสิริรัตนาธร
+
+</h2>
+
 </div>
+
+<div class="menu">
+
+☰
+
 </div>
-
-<nav>
-
-<a href="#">หน้าหลัก</a>
-
-<a href="#">ข่าวสาร</a>
-
-<a href="#">กิจกรรม</a>
-
-<a href="#">ประชาสัมพันธ์</a>
-
-<a href="#">ติดต่อ</a>
-
-</nav>
 
 </header>
 
 <section class="hero">
 
-<div class="hero-text">
+<div>
 
-<h1>SCOUT SPECIAL TROOP</h1>
+<h1>
 
-<p>
+SCOUT
 
-</p>
+<br>
 
-<button>ข่าวประชาสัมพันธ์</button>
+SPECIAL TROOP
 
-</div>
+</h1>
 
-</section>
-
-<div class="container">
-
-<div class="main-news">
-
-<div class="main-image">
-
-พื้นที่รูปข่าว
-
-</div>
-
-<div class="main-content">
-
-<h2>Thailand Contingent เตรียมความพร้อมสู่ MYJAM 15</h2>
-
-<p>
+<h3>
 
 กองลูกเสือพิเศษโรงเรียนสิริรัตนาธร
-จัดกิจกรรมเตรียมความพร้อมให้กับผู้แทนประเทศไทย
-เพื่อเข้าร่วมงาน Malaysian Jamboree ครั้งที่ 15
+
+</h3>
+
+<p>
+
+สร้างเยาวชนให้มีคุณธรรม
+
+ระเบียบวินัย
+
+และจิตอาสา
 
 </p>
 
-</div>
-
-</div>
-
-<div class="sidebar">
-
-<div class="side-card">
-
-<div class="thumb">รูป</div>
-
-<div class="side-text">
-
-<h3>Road to The Champions</h3>
-
-<p>กิจกรรมสร้างแรงบันดาลใจ</p>
-
-</div>
-
-</div>
-
-<div class="side-card">
-
-<div class="thumb">รูป</div>
-
-<div class="side-text">
-
-<h3>Pre Camp ครั้งที่ 2</h3>
-
-<p>ฝึกการอยู่ค่ายและการดำรงชีวิต</p>
-
-</div>
-
-</div>
-
-<div class="side-card">
-
-<div class="thumb">รูป</div>
-
-<div class="side-text">
-
-<h3>พิธีทบทวนคำปฏิญาณ</h3>
-
-<p>สวนสนามประจำปี</p>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<section class="section">
-
-<h2 class="section-title">
+<a href="#news">
 
 ข่าวประชาสัมพันธ์
 
+</a>
+
+</div>
+
+</section>
+<!-- ==========================
+ข่าวประชาสัมพันธ์
+========================== -->
+
+<section id="news">
+
+<h2 class="title">
+
+📢 ข่าวประชาสัมพันธ์
+
 </h2>
 
-<div class="grid">
+<div class="card">
+
+    <!-- ใส่ลิงก์รูปข่าวตรง src -->
+    <img src="https://scontent.fbkk12-1.fna.fbcdn.net/v/t39.30808-6/736997188_2221247445379604_3570920437758505369_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sMcQqWdfwQgQ7kNvwGn1AK0&_nc_oc=AdrmjMoER9gruXjFjHZTZSU_Aln9j9lHolZqAlWjwcbIv_58mjOn19fFCcxTHj2Jpjced7881aF6pQr8czvrXK8e&_nc_zt=23&_nc_ht=scontent.fbkk12-1.fna&_nc_gid=VkuaHDdy-1xLsgTxgoWD1A&_nc_ss=7b2a8&oh=00_AQArrwM-S7J1nLO-Pt3TErgRVFqGCQxtbJVxtRIXgQHu1g&oe=6A4F0606">
+
+    <div class="card-body">
+
+        <h3>
+
+        🇹🇭 Thailand Contingent
+        MYJAM 15
+
+        </h3>
+
+        <p>
+
+        ผู้แทนประเทศไทยเข้าร่วม
+        Malaysian Jamboree ครั้งที่ 15
+
+        </p>
+
+        <a href="#" class="btn">
+
+        อ่านเพิ่มเติม
+
+        </a>
+
+    </div>
+
+</div>
 
 <div class="card">
 
-<div class="card-image">ภาพข่าว</div>
+    <img src="https://scontent.fbkk12-3.fna.fbcdn.net/v/t39.30808-6/736413471_903860386068786_8184530206606915345_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1366&ctp=s2048x1366&_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Eg_Y4-i_U1cQ7kNvwHAWTht&_nc_oc=AdoafkYu00Ey_w5JVblz0m8dOpJKo7VXasv_xRMpHC0uRGzQPPqgT1r4lpW_3skSwSp6J4naNXe_liie5hTYjmQX&_nc_zt=23&_nc_ht=scontent.fbkk12-3.fna&_nc_gid=lZQP32ZalKpPb2imzB3Eaw&_nc_ss=7b2a8&oh=00_AQCWkHsn8G60Hxk7kNuPs8KbywATQTpHm3ZFk9lyCd7XzQ&oe=6A4F12E6">
 
-<div class="card-body">
+    <div class="card-body">
 
-<h3>MYJAM 15</h3>
+        <h3>
 
-<p>เตรียมเดินทางสู่ประเทศมาเลเซีย</p>
+        ⚜️ วันคล้ายวันสถาปนา
+        คณะลูกเสือแห่งชาติ
 
-</div>
+        </h3>
+
+        <p>
+
+        พิธีทบทวนคำปฏิญาณ
+        และสวนสนามประจำปี
+
+        </p>
+
+        <a href="#" class="btn">
+
+        อ่านเพิ่มเติม
+
+        </a>
+
+    </div>
 
 </div>
 
 <div class="card">
 
-<div class="card-image">ภาพข่าว</div>
+    <img src="https://scontent.fbkk12-4.fna.fbcdn.net/v/t39.30808-6/717440030_882293064892185_4730523391286672021_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x960&ctp=s1920x960&_nc_cat=103&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Rwa1f_57jn4Q7kNvwGPCUnk&_nc_oc=AdoaR3YT72SJnxzhGIpmk4cv7qgD-_-YTx23ekAwUCEWCsGWHl6Cn3_x80NUN1SyKRrRoot_TswUxWkRvVitCnmS&_nc_zt=23&_nc_ht=scontent.fbkk12-4.fna&_nc_gid=z2r_DomtG_pTNnoltkfTyQ&_nc_ss=7b2a8&oh=00_AQDeFxD7AQjZaKVV1YCHa5I7XswgS09GijQf5p7CjQQd8A&oe=6A4EEA20">
 
-<div class="card-body">
+    <div class="card-body">
 
-<h3>บริการชุมชน</h3>
+        <h3>
 
-<p>ลูกเสือจิตอาสาพัฒนาสังคม</p>
+        🏕️ Road to
+        The Champions
 
-</div>
+        </h3>
 
-</div>
+        <p>
 
-<div class="card">
+       
 
-<div class="card-image">ภาพข่าว</div>
+        </p>
 
-<div class="card-body">
+        <a href="#" class="btn">
 
-<h3>Scout Camp</h3>
+        อ่านเพิ่มเติม
 
-<p>กิจกรรมเดินทางไกลและพักแรม</p>
+        </a>
 
-</div>
-
-</div>
+    </div>
 
 </div>
 
 </section>
 
-<footer>
+<!-- ==========================
+เมนูลัด
+========================== -->
 
-© 2026 กองลูกเสือพิเศษโรงเรียนสิริรัตนาธร
+<section>
 
-</footer>
+<h2 class="title">
 
-</body>
-</html>
+⚡ เมนูลัด
+
+</h2>
+
+<div class="quick-grid">
+
+<a href="#">
+
+📄
+
+<span>คำสั่ง</span>
+
+</a>
+
+<a href="#">
+
+📝
+
+<span>บันทึกข้อความ</span>
+
+</a>
+
+<a href="#">
+
+📥
+
+<span>ดาวน์โหลดเอกสาร</span>
+
+</a>
+
+<a href="#">
+
+🖼️
+
+<span>รูปภาพกิจกรรม</span>
+
+</a>
+
+<a href="#">
+
